@@ -1,27 +1,74 @@
-# Hi there 👋<br>I'm **Zaid Al Maghfur** | FROM INDONESIA <img alt="indonesia" width="40" src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Animated-Flag-Indonesia.gif">
+<div align="center">
 
-<img align="right" alt="Coding" width="400" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+# Hi, I'm Zaid Al Maghfur, S.Tr.Kom. 👋
 
-### About Me:
-- ✨ Passionate about **Full Stack Development** and exploring new technologies.
-- 🌱 Currently honing my skills in **JavaScript, Golang, and Next.js**.
-- 📖 Experienced with **Laravel, React, Node.js, and Express.js**.
-- 🔍 Open to collaborations on **interesting web development projects**.
-- 🌐 Fun Fact: **I love bringing ideas to life through code and creativity.**
+### Head of Engineering · Healthcare & Enterprise Systems Architect
 
-### How to reach me:
-- 📧 **Email**: almaghfurzaid@gmail.com
-- 👨‍💼 **LinkedIn**: [Zaid Al Maghfur](https://linkedin.com/in/zaid-al-maghfur-67a52a244/)
-- 📸 **Instagram**: [@za_id8741](https://instagram.com/za_id8741)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Zaid%20Al%20Maghfur-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaid-al-maghfur-67a52a244/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-maghfur.vercel.app-111827?style=flat-square&logo=vercel&logoColor=white)](https://maghfur.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-almaghfurzaid%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:almaghfurzaid@gmail.com)
 
+📍 Bogor, Jawa Barat, Indonesia &nbsp;|&nbsp; 🏥 Healthcare IT (SIMRS · RIS-PACS · SATUSEHAT · BPJS) &nbsp;|&nbsp; ⚙️ Go · Laravel · TypeScript
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a><a href = ""><img src="https://miro.medium.com/max/1400/1*Jyn-rCxFSzGSeeuh9kysIQ.png" width="150"></a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://laravel.com/img/logomark.min.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer">
-    <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="40" height="40"/></a>
-    <a href="https://nextjs.org/" target="_blank" rel="noreferrer"><img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="40" height="40"/></a>
-    <a href="https://go.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="Golang" width="40" height="40"/></a>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"></a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> </p>
+</div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api?username=ZAIDALMAGHFUR&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="ZAIDALMAGHFUR"/></p>
-<p><img src="https://github-readme-streak-stats.herokuapp.com/?user=ZAIDALMAGHFUR&&theme=tokyonight" alt="ZAIDALMAGHFUR" /></p>
-<p><img src="https://github-readme-stats.vercel.app/api/top-langs?username=ZAIDALMAGHFUR&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="ZAIDALMAGHFUR" /></p>
+---
+
+### 👨‍💻 About Me
+
+I am a **Head of Engineering** at **PT Kemala Inti Solusi** and an Informatics Engineering (**S.Tr.Kom.**) graduate from **Politeknik IDN Bogor**. I specialize in architecting, scaling, and leading the delivery of mission-critical **Healthcare Information Systems (SIMRS & RIS-PACS)**, national regulatory integrations, and high-throughput backend services across Indonesian hospitals.
+
+- 🏥 **Healthcare Interoperability:** Production experience integrating **BPJS Kesehatan** (VClaim 2.0, Antrol V2, Mobile JKN, Apotik Online), **Kemenkes** (SATUSEHAT HL7 FHIR R4, SIRSRUTE, SIRANAP, E-Klaim INACBG), **BSRE** digital signatures, **Laboratory HL7/API**, and **Radiology PACS (Orthanc / DICOM)**.
+- 🏗️ **Systems Architecture & Leadership:** Leading cross-functional engineering teams, standardizing Clean Architecture in **Go** & **Laravel**, modernizing legacy desktop/VB6 modules into **Next.js** & **Go** daemons, and managing production Linux/Docker deployments.
+
+---
+
+### 🚀 Featured Systems & Projects
+
+| Project | Domain & Highlights | Core Tech Stack |
+| :--- | :--- | :--- |
+| **SIMRS v3 (Enterprise)** | Modular hospital ERP & Electronic Medical Record (RME) with 130+ master endpoints & BPJS/Kemenkes bridges | `Go (Fiber, GORM)` · `Laravel` · `Next.js` · `PostgreSQL` · `Redis` |
+| **Scanin / RIS-PACS v2** | Radiology Information System & PACS with Orthanc DICOM, SATUSEHAT FHIR R4, kiosk/queue display & AES-256-GCM encryption | `Go (Fiber)` · `Next.js` · `Orthanc DICOM` · `PostgreSQL` · `Docker` |
+| [**Smart Print Agent**](https://github.com/ZAIDALMAGHFUR/printer_agent) | Silent Windows System Tray print daemon for SIMRS labels, wristbands & receipts, replacing legacy VB6 tools | `Go` · `Windows GUI / Tray` · `ESC/POS` |
+| **Parkirin v2.0** | Smart parking & barrier gate automation with POS cashier, thermal printing, and AI license plate recognition (ALPR) | `Go` · `Next.js` · `PostgreSQL` · `Redis` · `MinIO` |
+| [**Absensi QR App**](https://github.com/ZAIDALMAGHFUR/Absens) | Employee attendance web application with QR Code check-in, shift/holiday schedules, and role management | `Laravel` · `Tailwind CSS` · `MySQL` |
+| [**PressBoot**](https://github.com/ZAIDALMAGHFUR/PressBoot) | Environmental sector & waste-data web platform (Work In Tech Bootcamp Runner-up project) | `Laravel` · `JavaScript` · `MySQL` |
+| [**BasicSIAKAD**](https://github.com/ZAIDALMAGHFUR/BasicSiakad) & [**Sistem Informasi Masjid**](https://github.com/ZAIDALMAGHFUR/masjid) | Academic information system (SIAKAD) and mosque management platform | `Laravel` · `Tailwind CSS` · `MySQL` |
+
+---
+
+### 🛠️ Tech Stack & Standards
+
+**Backend & Architecture**  
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+**Frontend & Mobile**  
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+
+**Databases, Infrastructure & Healthcare**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![HL7 FHIR](https://img.shields.io/badge/HL7_FHIR_R4-SATUSEHAT-00A86B?style=flat-square)
+![DICOM](https://img.shields.io/badge/DICOM-Orthanc_PACS-005596?style=flat-square)
+
+---
+
+### 📊 GitHub Overview
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ZAIDALMAGHFUR&show_icons=true&theme=tokyonight&hide_border=true" alt="Zaid Al Maghfur GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZAIDALMAGHFUR&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</div>
