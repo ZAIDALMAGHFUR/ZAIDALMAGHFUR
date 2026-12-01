@@ -37,7 +37,7 @@ I am a **Head of Engineering** at **PT Kemala Inti Solusi** and an Informatics E
 | :--- | :--- | :--- |
 | **SIMRS** | Modular hospital ERP & Electronic Medical Record (RME) & BPJS/Kemenkes bridges | `Go (Fiber, GORM)` · `Laravel` · `Next.js` · `PostgreSQL` · `Redis` |
 | **RIS** | Radiology Information System with SATUSEHAT HL7 FHIR R4 integration | `Go (Fiber)` · `Next.js` · `PostgreSQL` · `Redis` · `Docker` |
-| **SIAKAD & Education Platforms** | Academic Information System (SIAKAD) & Learning Management System (LMS) for institutional academic operations | `Laravel` · `TypeScript` · `Next.js` · `PostgreSQL` · `MySQL` |
+| **Education Platforms** | Academic Information System (SIAKAD) & Learning Management System (LMS) for institutional academic operations | `Laravel` · `TypeScript` · `Next.js` · `PostgreSQL` · `MySQL` |
 | [**Smart Print Agent**](https://github.com/ZAIDALMAGHFUR/printer_agent) | Silent Windows System Tray print daemon for SIMRS labels, wristbands & receipts, replacing legacy VB6 tools | `Go` · `Windows GUI / Tray` · `ESC/POS` |
 | **Parkirin v2.0** | Smart parking & barrier gate automation with POS cashier, thermal printing, and AI license plate recognition (ALPR) | `Go` · `Next.js` · `PostgreSQL` · `Redis` · `MinIO` |
 
