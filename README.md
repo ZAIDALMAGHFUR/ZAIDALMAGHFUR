@@ -19,7 +19,7 @@
 I am a **Head of Engineering** at **PT Kemala Inti Solusi** and an Informatics Engineering (**S.Tr.Kom.**) graduate from **Politeknik IDN Bogor**. I specialize in architecting, securing, and leading the delivery of mission-critical **Healthcare Information Systems (SIMRS & RIS)**, **Education Systems (SIAKAD & LMS)**, and scalable enterprise platforms.
 
 - 🏥 **Healthcare Interoperability:** Production experience integrating **BPJS Kesehatan** (VClaim 2.0, Antrol V2, Mobile JKN, Apotik Online), **Kemenkes** (SATUSEHAT HL7 FHIR R4, SIRSRUTE, SIRANAP, E-Klaim INACBG), **BSRE** digital signatures, and **Laboratory HL7/API**.
-- 🎓 **Education & Enterprise Systems:** Designing and building academic platforms (**SIAKAD**, **LMS**), attendance systems, cross-platform mobile apps (**Flutter**, **Kotlin**), and hardware-integrated enterprise platforms.
+- 🎓 **Education & Enterprise Systems:** Designing and building academic platforms (**SIAKAD**, **LMS**), cross-platform mobile apps (**Flutter**, **Kotlin**), and hardware-integrated enterprise platforms.
 - 🐧 **Infrastructure, Kubernetes & Cybersecurity:** Proficient in **Linux Server** administration, container orchestration with **Docker & Kubernetes**, multi-database architecture (**PostgreSQL**, **MySQL**, **MongoDB**, **Redis**), and **Cybersecurity** practices (application hardening, AEAD AES-256-GCM encryption, secure auth, and UU PDP data protection compliance).
 
 ---
@@ -35,14 +35,11 @@ I am a **Head of Engineering** at **PT Kemala Inti Solusi** and an Informatics E
 
 | Project | Domain & Highlights | Core Tech Stack |
 | :--- | :--- | :--- |
-| **SIMRS v3 (Enterprise)** | Modular hospital ERP & Electronic Medical Record (RME) with 130+ master endpoints & BPJS/Kemenkes bridges | `Go (Fiber, GORM)` · `Laravel` · `Next.js` · `PostgreSQL` · `Redis` |
-| **Scanin (RIS)** | Radiology Information System with SATUSEHAT HL7 FHIR R4 integration, kiosk/queue display & AES-256-GCM security | `Go (Fiber)` · `Next.js` · `PostgreSQL` · `Redis` · `Docker` |
+| **SIMRS** | Modular hospital ERP & Electronic Medical Record (RME) with 130+ master endpoints & BPJS/Kemenkes bridges | `Go (Fiber, GORM)` · `Laravel` · `Next.js` · `PostgreSQL` · `Redis` |
+| **RIS** | Radiology Information System with SATUSEHAT HL7 FHIR R4 integration, kiosk/queue display & AES-256-GCM security | `Go (Fiber)` · `Next.js` · `PostgreSQL` · `Redis` · `Docker` |
 | **SIAKAD & Education Platforms** | Academic Information System (SIAKAD) & Learning Management System (LMS) for institutional academic operations | `Laravel` · `TypeScript` · `Next.js` · `PostgreSQL` · `MySQL` |
 | [**Smart Print Agent**](https://github.com/ZAIDALMAGHFUR/printer_agent) | Silent Windows System Tray print daemon for SIMRS labels, wristbands & receipts, replacing legacy VB6 tools | `Go` · `Windows GUI / Tray` · `ESC/POS` |
 | **Parkirin v2.0** | Smart parking & barrier gate automation with POS cashier, thermal printing, and AI license plate recognition (ALPR) | `Go` · `Next.js` · `PostgreSQL` · `Redis` · `MinIO` |
-| [**Absensi QR App**](https://github.com/ZAIDALMAGHFUR/Absens) | Employee attendance web application with QR Code check-in, shift/holiday schedules, and role management | `Laravel` · `Tailwind CSS` · `MySQL` |
-| [**PressBoot**](https://github.com/ZAIDALMAGHFUR/PressBoot) | Environmental sector & waste-data web platform (Work In Tech Bootcamp Runner-up project) | `Laravel` · `JavaScript` · `MySQL` |
-| [**BasicSIAKAD**](https://github.com/ZAIDALMAGHFUR/BasicSiakad) & [**Sistem Informasi Masjid**](https://github.com/ZAIDALMAGHFUR/masjid) | Open-source academic information system starter and mosque management platform | `Laravel` · `Tailwind CSS` · `MySQL` |
 
 ---
 
